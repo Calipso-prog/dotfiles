@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="smb://192.168.0.68/pizza-share/" added="2025-05-09T21:35:22.166238Z" modified="2025-05-09T21:35:22.166258Z" visited="2025-05-09T21:35:22.166246Z">
+    <title>pizza-share on 192.168.0.68</title>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;org.gnome.Nautilus %u&apos;" modified="2025-05-09T21:35:22.166251Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="sftp://192.168.0.23/" added="2025-07-01T19:00:52.812989Z" modified="2025-07-01T19:00:52.813006Z" visited="2025-07-01T19:00:52.812997Z">
+    <title>/ on 192.168.0.23</title>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;org.gnome.Nautilus %u&apos;" modified="2025-07-01T19:00:52.813001Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="smb://192.168.0.77/pizza-nas-share1/" added="2025-09-23T20:21:45.825857Z" modified="2025-09-23T20:21:45.825881Z" visited="2025-09-23T20:21:45.825867Z">
+    <title>pizza-nas-share1 on 192.168.0.77</title>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;org.gnome.Nautilus %u&apos;" modified="2025-09-23T20:21:45.825873Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="smb://192.168.0.77/pizza-nas-share2/" added="2025-09-23T20:21:56.809244Z" modified="2025-09-23T20:21:56.809260Z" visited="2025-09-23T20:21:56.809252Z">
+    <title>pizza-nas-share2 on 192.168.0.77</title>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;org.gnome.Nautilus %u&apos;" modified="2025-09-23T20:21:56.809255Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="smb://192.168.0.77/pizza-nas-share3/" added="2025-09-23T20:22:05.909327Z" modified="2025-09-23T20:22:05.909344Z" visited="2025-09-23T20:22:05.909336Z">
+    <title>pizza-nas-share3 on 192.168.0.77</title>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;org.gnome.Nautilus %u&apos;" modified="2025-09-23T20:22:05.909340Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="smb://192.168.0.68/pizza-share-admin/" added="2025-10-17T19:59:49.558505Z" modified="2025-10-17T19:59:49.558526Z" visited="2025-10-17T19:59:49.558516Z">
+    <title>pizza-share-admin on 192.168.0.68</title>
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <bookmark:applications>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;org.gnome.Nautilus %u&apos;" modified="2025-10-17T19:59:49.558520Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
